@@ -1,0 +1,21 @@
+.mmm-miniflux-item {
+	padding: 4px 0;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mmm-miniflux-item:last-child {
+	border-bottom: none;
+}
+
+.mmm-miniflux-title {
+	line-height: 1.3;
+}
+
+.mmm-miniflux-meta {
+	margin-top: 2px;
+}
+
+.mmm-miniflux-description {
+	margin-top: 2px;
+	line-height: 1.2;
+}

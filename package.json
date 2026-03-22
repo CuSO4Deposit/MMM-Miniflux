@@ -1,0 +1,12 @@
+{
+  "name": "MMM-Miniflux",
+  "version": "1.0.0",
+  "description": "MagicMirror² module for displaying articles from Miniflux RSS reader",
+  "main": "MMM-Miniflux.js",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "keywords": ["magicmirror", "miniflux", "rss", "news"],
+  "license": "MIT"
+}
